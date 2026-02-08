@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="24" fill="#1C1917"/>
+  <g transform="translate(32, 32)">
+    <!-- Mountain shape -->
+    <path d="M64 20 L120 100 L8 100 Z" fill="#8B6914" opacity="0.8"/>
+    <path d="M80 40 L128 100 L32 100 Z" fill="#A67C00"/>
+    <!-- Goat silhouette -->
+    <ellipse cx="64" cy="85" rx="20" ry="12" fill="#D4A84B"/>
+    <circle cx="54" cy="78" r="8" fill="#D4A84B"/>
+    <path d="M48 72 L44 64 M60 72 L64 64" stroke="#D4A84B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
